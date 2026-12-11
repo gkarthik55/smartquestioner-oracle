@@ -1,0 +1,22 @@
+Project: Smart Questionnaire and Seekr Project – Oracle
+
+Role: Senior Member Technical Staff / Software Developer 3
+
+Project Overview
+
+Worked on the Smart Questionnaire initiative, a chatbot-based tool designed to support Development, Support and BDE teams. The primary objective was to reduce repetitive bug status updates, simplify defect investigation and improve visibility into recurring issues.
+
+The solution integrated with internal tools such as Seekr, an internal defect management and knowledge tool used to capture defect details, descriptions and relevant keywords, and BugDB to retrieve and manage defect information.
+
+Key Responsibilities
+
+- Designed and developed REST APIs using Spring Boot and Microservices architecture.
+- Integrated with Seekr and BugDB endpoints to support bug search, retrieval, creation, comments and tracking.
+- Implemented response filtering to provide relevant and essential information.
+- Analyzed recurring issue patterns and categorized bugs based on keywords.
+- Presented issue trends and category-wise distributions through graphical visualizations and dashboards to help teams identify recurring problems.
+- Followed coding standards and best practices to build maintainable and reliable services.
+
+Technology Stack
+
+Core Java, Spring Boot, Microservices, REST APIs, JSON, Seekr REST Endpoints, Git, Jira, Eclipse IDE and Oracle Database.
